@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Django
+db.sqlite3
+local_settings.py
+
+# Environment (САМОЕ ВАЖНОЕ: не слейте пароли!)
+.env
+venv/
+
+# Media (Пользовательские файлы не храним в Git, они тяжелые)
+media/
+
+# Static collection folder
+staticfiles/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
